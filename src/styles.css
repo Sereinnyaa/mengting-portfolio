@@ -325,3 +325,13 @@ footer h2 { font-size: clamp(58px, 8.5vw, 130px); margin: 8vh 0 6vh; }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
 }
+
+.doudou-film { position: relative; flex: 1; min-height: 0; overflow: hidden; border-radius: 18px; border: 1px solid var(--line); background: #060708; }
+.doudou-film > * { position: absolute; inset: 0; width: 100%; height: 100%; }
+.doudou-film button, .doudou-film a { display: flex; align-items: center; justify-content: center; gap: 4%; background: radial-gradient(ellipse at 32% 70%, #433023, #191b21 56%, #101116); color: #fff5e7; border: none; font: inherit; cursor: pointer; }
+.doudou-film img { width: 31%; height: 88%; object-fit: contain; transition: transform .3s; }
+.doudou-film button:hover img { transform: translateY(-3%); }
+.doudou-film button:focus-visible { outline: 2px solid #aacaff; outline-offset: -5px; }
+.doudou-film span { text-align: left; font-size: clamp(16px, 2.35vw, 40px); font-weight: 600; }
+.doudou-film small { display: block; width: fit-content; margin-top: 1.3em; border-radius: 30px; padding: .7em 1.3em; background: #ffe2bc; color: #432f25; font-size: clamp(11px, 1vw, 16px); }
+@media(max-width: 1000px) { .doudou-film { flex: none; aspect-ratio: 16/9; } }

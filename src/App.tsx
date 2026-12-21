@@ -33,6 +33,17 @@ const projects = [
   {
     id: '04',
     company: '个人项目',
+    title: '兜兜',
+    role: 'iOS · AI 地陪 · 独立设计与开发',
+    summary: '我常常走过一条街，才想起收藏过的店就在附近。如果兜兜知道店还开着，逛完也赶得上和朋友见面，就轻轻提醒我一下。',
+    metrics: [['感知', '位置与可用时间'], ['提醒', '按紧迫程度分级'], ['记忆', '区分这次与平时']],
+    visual: 'doudou',
+    link: 'https://doudou-walk.pocketbay.app/',
+    linkLabel: '了解兜兜',
+  },
+  {
+    id: '05',
+    company: '个人项目',
     title: 'TripSage',
     role: '旅行 Agent · RAG · 工具调用',
     summary: '一个能够规划完整行程、查询实时交通方案，并从个人差旅知识库中回答政策问题的旅行 Agent。',
@@ -42,7 +53,7 @@ const projects = [
     linkLabel: '访问 TripSage',
   },
   {
-    id: '05',
+    id: '06',
     company: '个人项目',
     title: 'AutoDeck',
     role: 'PPT Agent · 内容规划 · 自动生成',
@@ -164,7 +175,37 @@ function MediaTile({ src, alt, className = '' }: { src: string; alt: string; cla
   return <figure className={className}><img src={src} alt={alt} /><figcaption>{alt}</figcaption></figure>
 }
 
+function DoudouFilm() {
+  const player = useRef<HTMLVideoElement>(null)
+  const [started, setStarted] = useState(false)
+  const [failed, setFailed] = useState(false)
+  useEffect(() => {
+    const video = player.current!
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) video.pause()
+    })
+    observer.observe(video)
+    return () => observer.disconnect()
+  }, [])
+  return (
+    <div className="doudou-film">
+      <video ref={player} controls={started} playsInline preload="none" aria-label="兜兜产品概念片"
+        src="https://doudou-walk.pocketbay.app/film.mp4"
+        onError={() => setFailed(true)} />
+      {failed ? <a href="https://doudou-walk.pocketbay.app/" target="_blank" rel="noreferrer">视频加载失败，前往项目页观看 ↗</a>
+        : !started && <button onClick={() => {
+          setStarted(true)
+          player.current?.play().catch(() => setStarted(false))
+        }}>
+          <img src="assets/doudou.png" alt="" />
+          <span>带上兜兜，随便走走。<small>▶　播放概念片</small></span>
+        </button>}
+    </div>
+  )
+}
+
 function ProjectVisual({ type }: { type: string }) {
+  if (type === 'doudou') return <DoudouFilm />
   if (type === 'agent') return <div className="project-media project-media-pair"><MediaTile className="media-photo" src="assets/qa-office.webp" alt="阿里国际经历" /><MediaTile className="media-screen" src="assets/qa-evaluation.webp" alt="答疑 Agent 评测归因体系" /></div>
   if (type === 'fulfillment') return <div className="project-media project-media-pair"><MediaTile className="media-photo" src="assets/fulfillment-life.webp" alt="阿里国际团队活动" /><MediaTile className="media-screen" src="assets/fulfillment-brain.webp" alt="履约体验决策大脑" /></div>
   if (type === 'focus') return <div className="project-media project-media-pair"><MediaTile className="media-photo" src="assets/focus-life-v2.webp" alt="焦点科技经历" /><MediaTile className="media-screen" src="assets/focus-assistant.webp" alt="AI 洽谈助手产品界面" /></div>
