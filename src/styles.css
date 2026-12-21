@@ -246,7 +246,7 @@ footer h2 .value-word {
 .project-media figure::after { content: ''; position: absolute; inset: auto 0 0; height: 30%; background: linear-gradient(transparent, rgba(0, 0, 0, .62)); pointer-events: none; }
 .project-media figcaption { position: absolute; z-index: 1; left: 12px; bottom: 12px; padding: 7px 10px; border-radius: 9px; background: rgba(5, 6, 7, .78); backdrop-filter: blur(10px); color: #d5dde2; font-size: 10px; letter-spacing: .03em; }
 .project-media-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-.project-media-three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.project-media .media-input img { object-fit: cover; }
 
 footer { min-height: 100svh; padding: 110px 5vw 32px; display: flex; flex-direction: column; background: radial-gradient(circle at 80% 30%, rgba(47, 115, 255, .12), transparent 26%); }
 footer h2 { font-size: clamp(58px, 8.5vw, 130px); margin: 8vh 0 6vh; }
@@ -313,7 +313,7 @@ footer h2 { font-size: clamp(58px, 8.5vw, 130px); margin: 8vh 0 6vh; }
   .metric-row { grid-template-columns: 1fr; }
   .metric-row > div { display: flex; justify-content: space-between; align-items: center; }
   .project-media { min-height: auto; }
-  .project-media-pair, .project-media-three { grid-template-columns: 1fr; }
+  .project-media-pair { grid-template-columns: 1fr; }
   .footer-links { grid-template-columns: 1fr; }
   .footer-links a + a { border-left: 0; padding-left: 3px; }
   .footer-links a:nth-child(3) { grid-column: auto; }

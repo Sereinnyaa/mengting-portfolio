@@ -8,7 +8,7 @@ const projects = [
     company: '阿里国际',
     title: '供应链答疑 Agent',
     role: 'AI 产品 · Agent · 评测体系',
-    summary: '将分散的供应链知识、工具调用与业务规则组织成可验证的答疑链路，让回答不仅“能答”，更能被业务信任、定位和持续优化。',
+    summary: '商家问的是同一个问题，换个发货场景，答案就可能变了。我把答错的对话一轮轮拆开看，找到遗漏的条件，再用原问题检验修改效果。',
     metrics: [['91%', '回答准确率'], ['65 → 82', '用户满意度'], ['+35pp', '质量提升']],
     visual: 'agent',
   },
@@ -17,7 +17,7 @@ const projects = [
     company: '阿里国际',
     title: '履约体验决策大脑',
     role: 'AI 产品 · 决策支持 · 策略闭环',
-    summary: '围绕物流履约体验，将需求感知、方案决策、异常归因与治理闭环串成一套可执行的智能决策流程。',
+    summary: '系统显示订单已经恢复，买家为什么还在催？复盘重复咨询时，我发现买家更想知道包裹走到了哪一步、还要等多久。',
     metrics: [['买得到', '个性化方案'], ['送得到', '异常主动治理'], ['服务好', '体验持续优化']],
     visual: 'fulfillment',
   },
@@ -26,7 +26,7 @@ const projects = [
     company: '焦点科技',
     title: 'AI 洽谈助手',
     role: 'AI 产品 · 跨境 B2B · 快速原型',
-    summary: '面向跨境 B2B 洽谈场景，在对话发生的当下理解商品与供应商语境，生成更贴近业务的沟通建议并支持快速验证。',
+    summary: '买家和供应商打过招呼，接下来聊什么？我把起订量、打样等问题放到输入框上方。每次给三条建议，买家可以改好再发。',
     metrics: [['理解', '商品与供应商语境'], ['辅助', '实时沟通决策'], ['迭代', '反馈驱动优化']],
     visual: 'focus',
   },
@@ -34,7 +34,7 @@ const projects = [
     id: '04',
     company: '个人项目',
     title: '兜兜',
-    role: 'iOS · AI 地陪 · 独立设计与开发',
+    role: 'iOS · 城市漫游 Personal Agent · 独立设计与开发',
     summary: '我常常走过一条街，才想起收藏过的店就在附近。如果兜兜知道店还开着，逛完也赶得上和朋友见面，就轻轻提醒我一下。',
     metrics: [['感知', '位置与可用时间'], ['提醒', '按紧迫程度分级'], ['记忆', '区分这次与平时']],
     visual: 'doudou',
@@ -46,7 +46,7 @@ const projects = [
     company: '个人项目',
     title: 'TripSage',
     role: '旅行 Agent · RAG · 工具调用',
-    summary: '一个能够规划完整行程、查询实时交通方案，并从个人差旅知识库中回答政策问题的旅行 Agent。',
+    summary: '“出发时间改到周五下午，其他照旧。”我想让差旅助手记住上次的偏好，也能随时改条件、查车次，顺手核对公司的报销规定。',
     metrics: [['规划', '完整差旅行程'], ['查询', '实时交通方案'], ['检索', '差旅政策知识']],
     visual: 'tripsage',
     link: 'https://tripsage.pocketbay.app/',
@@ -54,10 +54,10 @@ const projects = [
   },
   {
     id: '06',
-    company: '个人项目',
+    company: '团队项目',
     title: 'AutoDeck',
     role: 'PPT Agent · 内容规划 · 自动生成',
-    summary: '从一个主题或源文件出发，自动组织演示叙事、规划页面结构，并生成一套可继续编辑的完整幻灯片。',
+    summary: '有人攒了一堆资料，有人只有一个题目。带队做 AutoDeck 时，我给这两种起点各留了一个入口，让用户先改大纲，再生成可以继续编辑的 PPT。',
     metrics: [['输入', '主题或文件'], ['规划', '演示叙事结构'], ['输出', '可编辑幻灯片']],
     visual: 'autodeck',
     link: 'https://github.com/Sereinnyaa/AutoDeck',
@@ -66,11 +66,11 @@ const projects = [
 ]
 
 const expertise = [
-  ['01', 'AI Agent 产品', '从真实任务出发设计 Agent 循环、工具边界、异常兜底与必要的人机协作。'],
-  ['02', 'RAG 与评测', '搭建知识结构、检索链路与评测集，让模型表现从“凭感觉”变成可以定位和迭代的数据。'],
-  ['03', '产品策略', '识别最值得解决的切入点，在业务约束与用户价值之间形成清晰、可落地的产品方向。'],
-  ['04', '快速原型', '尽早把 AI 行为做成可体验的原型，用真实反馈验证需求、交互和模型能力边界。'],
-  ['05', '数据驱动迭代', '结合用户反馈、业务指标与模型评测，让产品从一次惊艳演示走向稳定可用。'],
+  ['01', 'Agent 交互', '改一次出发时间，哪些条件应该保留？我会把这些细节做进交互里，让人随时能改主意。'],
+  ['02', 'RAG 与评测', '遇到答错的问题，我会顺着对话去查，看看是没找到资料、漏看了条件，还是用错了工具。'],
+  ['03', '用户研究', '做洽谈助手时，我请买家聊了聊上次采购的经历，再对照聊天记录，找出对话停在哪一步。'],
+  ['04', '快速原型', '有些问题点两下就明白了。比如改一趟车，直接改卡片和再说一句话，哪种更顺手？'],
+  ['05', '实验分析', '推荐的问题有人点，也有人发。再往后看一周，买家和供应商有没有继续聊下去？'],
 ]
 
 const traits = [
@@ -209,8 +209,8 @@ function ProjectVisual({ type }: { type: string }) {
   if (type === 'agent') return <div className="project-media project-media-pair"><MediaTile className="media-photo" src="assets/qa-office.webp" alt="阿里国际经历" /><MediaTile className="media-screen" src="assets/qa-evaluation.webp" alt="答疑 Agent 评测归因体系" /></div>
   if (type === 'fulfillment') return <div className="project-media project-media-pair"><MediaTile className="media-photo" src="assets/fulfillment-life.webp" alt="阿里国际团队活动" /><MediaTile className="media-screen" src="assets/fulfillment-brain.webp" alt="履约体验决策大脑" /></div>
   if (type === 'focus') return <div className="project-media project-media-pair"><MediaTile className="media-photo" src="assets/focus-life-v2.webp" alt="焦点科技经历" /><MediaTile className="media-screen" src="assets/focus-assistant.webp" alt="AI 洽谈助手产品界面" /></div>
-  if (type === 'tripsage') return <div className="project-media project-media-three"><MediaTile className="media-screen" src="assets/tripsage-home.webp" alt="TripSage 首页" /><MediaTile className="media-screen" src="assets/tripsage-knowledge.webp" alt="个人差旅知识空间" /><MediaTile className="media-screen" src="assets/tripsage-results.webp" alt="实时差旅方案查询" /></div>
-  return <div className="project-media project-media-pair"><MediaTile className="media-screen" src="assets/autodeck-input.webp" alt="AutoDeck 主题输入" /><MediaTile className="media-screen" src="assets/autodeck-output.webp" alt="AutoDeck 幻灯片输出" /></div>
+  if (type === 'tripsage') return <div className="project-media project-media-pair"><MediaTile className="media-screen" src="assets/tripsage-knowledge.webp" alt="个人差旅知识空间" /><MediaTile className="media-screen" src="assets/tripsage-results.webp" alt="实时差旅方案查询" /></div>
+  return <div className="project-media project-media-pair"><MediaTile className="media-screen media-input" src="assets/autodeck-input.webp" alt="AutoDeck 主题输入" /><MediaTile className="media-screen" src="assets/autodeck-output.webp" alt="AutoDeck 幻灯片输出" /></div>
 }
 
 function ProjectCard({ project, index }: { project: typeof projects[number]; index: number }) {
@@ -283,7 +283,7 @@ export default function App() {
               <strong>AI 产品经理</strong>
               <p>一个被好奇心推动前进的 AI 产品 er，既在意数据和逻辑，也在意审美和体验。</p>
             </div>
-            <p className="player-background">现就读于东南大学电子信息硕士，本科毕业于中国海洋大学计算机科学与技术专业。在阿里国际、焦点科技和个人项目里，持续把问题拆清楚，再把想法做成可以体验和验证的产品。</p>
+            <p className="player-background">本科在中国海洋大学学计算机，现在在东南大学读电子信息硕士。做过失语症康复训练的人机交互研究，也在阿里国际和焦点科技做过 AI 产品实习。</p>
             <div className="edu-tags"><span>国家奖学金</span><span>CCF-B 一作</span><span>IELTS 7.5</span></div>
           </Fade>
           <Fade className="trait-panel" delay={.1}>
@@ -306,7 +306,7 @@ export default function App() {
 
       <section className="projects" id="projects">
         <div className="section-index">03 / 代表项目</div>
-        <Fade><div className="projects-heading"><h2>项目案例</h2><p>五个案例，记录我如何把企业 AI 与个人想法从问题推进到真实产品。</p></div></Fade>
+        <Fade><div className="projects-heading"><h2>项目案例</h2><p>实习里遇到的难题，还有独立开发和团队合作的作品。</p></div></Fade>
         <div className="project-stack">{projects.map((project, index) => <ProjectCard key={project.id} project={project} index={index} />)}</div>
       </section>
 
